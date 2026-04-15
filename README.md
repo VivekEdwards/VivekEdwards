@@ -1,7 +1,7 @@
 #  **Vivek Edwards Munnangi — Data Engineer**
 ### *Data Engineering • Cloud • Python • BigQuery • Airflow*
 
-📧 **vivek.edwardsmunnangi@cognizant.com**  
+📧 **m.v.edwards30@gmail.com**   
 📱 **+91‑9014944844**  
 🌍 **Hyderabad, India**
 
