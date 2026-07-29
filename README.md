@@ -8,7 +8,7 @@
 ---
 
 ## 🚀 About Me
-A dedicated **Data Engineer** with **5+ years of experience** in building data pipelines, cloud workflows, automation, and data operations. Skilled in **Python**, **GCP BigQuery**, **Airflow**, and **SQL** with strong experience in handling enterprise‑scale data workloads and operational support.
+A dedicated **Data Engineer** with **4.5 years of experience** in building data pipelines, cloud workflows, automation, and data operations. Skilled in **Python**, **GCP BigQuery**, **Airflow**, and **SQL** with strong experience in handling enterprise‑scale data workloads and operational support.
 
 I enjoy solving problems, optimizing systems, automating workflows, and building reliable cloud data solutions.
 
@@ -62,23 +62,23 @@ I enjoy solving problems, optimizing systems, automating workflows, and building
 - Monitored and debugged Airflow DAGs  
 - Closed ServiceNow tickets without SLA breaches  
 - Automated consumer‑data workflows using Python  
-- Collaborated in daily stand‑ups with cross‑functional teams  
-
----
-
-### **Bruthika Software Services – Data Engineer**  
-📅 *Aug 2018 – Jan 2021*  
-📍 Hyderabad, India  
-
-**Key Contributions:**
+- Collaborated in daily stand‑ups with cross‑functional teams
 - Data extraction, SQL development, and validation  
 - Working with flat files (CSV/Text) and ETL operations  
 - Supported client tickets using ServiceNow  
-- Exported/imported data between systems  
+- Exported/imported data between systems 
 
 ---
 
 ## 📂 Project Experience
+
+### 🔹 **Bayer Crop Science**  
+**Role:** Data Engineer  
+**Period:** Oct 2025 – till date
+- Designed and implemented a Bigquery AI agent for efficient data retrieval
+- Performed schema comparisons between production and non-production environments to detect inconsistencies
+- Monitored and maintained Airflow DAG workflows, troubleshooting issues through log analysis and implementing client-driven enhancements.
+
 
 ### 🔹 **Wendy’s International Inc – Legacy App Support**  
 **Role:** Data Engineer  
@@ -86,7 +86,8 @@ I enjoy solving problems, optimizing systems, automating workflows, and building
 - Supported AWS → GCP migration  
 - Built SQL validation scripts in BigQuery  
 - Monitored Airflow DAGs and performed fixes  
-- Ensured SLA compliance using ServiceNow  
+- Ensured SLA compliance using ServiceNow
+- Monitoring the Airflow DAGs and checking the logs, making modifications as per the client requirements.
 
 ---
 
@@ -108,16 +109,6 @@ I enjoy solving problems, optimizing systems, automating workflows, and building
 - Retrieved analytics data using BigQuery  
 - Supported TV activation workflows  
 - Resolved ServiceNow tickets within SLA  
-
----
-
-### 🔹 **HHAExchange – Home Care Platform**  
-**Role:** Tech Support / Data Engineer  
-**Period:** Aug 2018 – Jan 2021  
-- Extracted consumer data using MS SQL Server  
-- Loaded data from external CSV/flat files  
-- Provided technical support for client tickets  
-- Performed data export/import operations  
 
 ---
 
