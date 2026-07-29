@@ -79,6 +79,7 @@ I enjoy solving problems, optimizing systems, automating workflows, and building
 - Performed schema comparisons between production and non-production environments to detect inconsistencies
 - Monitored and maintained Airflow DAG workflows, troubleshooting issues through log analysis and implementing client-driven enhancements.
 
+---
 
 ### 🔹 **Wendy’s International Inc – Legacy App Support**  
 **Role:** Data Engineer  
